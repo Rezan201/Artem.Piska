@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Массажист Артем ПИДАРАС | Профессиональный секс</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Стили заголовков */
+        h1, h2, h3 {
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            color: #ff0000;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: #ff3333;
+        }
+        
+        /* Стили текста */
+        p {
+            margin-bottom: 15px;
+        }
+        
+        /* Стили кнопок */
+        .btn {
+            display: inline-block;
+            background-color: #ff0000;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #cc0000;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+        }
+        
+        /* Стили шапки */
+        header {
+            background-color: #000;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #ff0000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        
+        .logo span {
+            color: #ff0000;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            color: #ff0000;
+        }
+        
+        /* Стили главного баннера */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://source.unsplash.com/random/1600x900/?massage') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin-top: 70px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        /* Стили секций */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        /* Стили услуг */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: #111;
+            padding: 30px;
+            border-radius: 5px;
+            border-left: 4px solid #ff0000;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+        
+        .service-card .price {
+            color: #ff0000;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+        
+        /* Стили обо мне */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.2);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Стили отзывов */
+        .reviews-slider {
+            display: flex;
+            overflow-x: auto;
+            gap: 30px;
+            padding: 20px 0;
+            scrollbar-width: thin;
+            scrollbar-color: #ff0000 #000;
+        }
+        
+        .review-card {
+            min-width: 300px;
+            background-color: #111;
+            padding: 25px;
+            border-radius: 5px;
+            border-top: 4px solid #ff0000;
+        }
+        
+        .review-text {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .review-author {
+            font-weight: bold;
+            color: #ff0000;
+        }
+        
+        /* Стили контактов */
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 20px;
+        }
+        
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            color: #ff0000;
+            margin-right: 10px;
+            width: 20px;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            background-color: #111;
+            border: 1px solid #333;
+            border-radius: 5px;
+            color: #fff;
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #ff0000;
+        }
+        
+        /* Стили подвала */
+        footer {
+            background-color: #111;
+            padding: 40px 0;
+            text-align: center;
+            border-top: 2px solid #ff0000;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .social-links a {
+            color: #fff;
+            margin-left: 15px;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            color: #ff0000;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Массажист <span>Артем</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#about">Обо мне</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Профессиональный массаж от Артема ПИДАРАСА</h1>
+                <p>Квалифицированный массажист с многолетним опытом и множеством хуев в жопе. Индивидуальный подход к каждому клиенту. Восстановление здоровья и гармонии тела а так же поднятию настроения и не только.</p>
+                <a href="#contact" class="btn">Записаться на сеанс</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Мои услуги</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Классический массаж</h3>
+                    <p>Расслабляющий массаж всего тела длинным,упругим, страпоном. Направленный на снятие напряжения и улучшение общего состояния и сексуальной жизни,.</p>
+                    <p class="price">2500 руб./60 мин</p>
+                </div>
+                <div class="service-card">
+                    <h3>Лечебный массаж</h3>
+                    <p>Специализированный массаж, направленный на решение конкретных проблем с писькой вагиной и членом.</p>
+                    <p class="price">3000 руб./60 мин</p>
+                </div>
+                <div class="service-card">
+                    <h3>Спортивный массаж</h3>
+                    <p>Интенсивный массаж для спортсменов, способствующий восстановлению после тренировок а так же пиздить лопатой.</p>
+                    <p class="price">3200 руб./60 мин</p>
+                </div>
+                <div class="service-card">
+                    <h3>Антицеллюлитный массаж</h3>
+                    <p>Специальная техника массажа, направленная на борьбу с гемороем и простатой.</p>
+                    <p class="price">2800 руб./60 мин</p>
+                </div>
+                <div class="service-card">
+                    <h3>Расслабляющий массаж</h3>
+                    <p>Нежный массаж с использованием ароматических масел для глубокого расслабления и снятия стресса через анал, с помощью разноцветных вибраторов разных размеров и ригулируемые по скорости вибрации.</p>
+                    <p class="price">2700 руб./60 мин</p>
+                </div>
+                <div class="service-card">
+                    <h3>Массаж спины</h3>
+                    <p>Целенаправленная работа с мышцами спины для снятия болей и улучшения осанки.</p>
+                    <p class="price">2000 руб./40 мин</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Обо мне</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Артем - квалифицированный ПИДАРАС</h3>
+                    <p>Я профессиональный массажист с более чем 8-летним опытом работы. Прошел обучение в лучших массажных школах России и Европы опробовавший все методики перечисленные ниже..</p>
+                    <p>Специализируюсь на различных техниках массажа, включая классический, лечебный, спортивный, антицеллюлитный, анальный, при помощи страпона и многие другие виды массажей. Индивидуально подхожу к каждому клиенту, учитывая особенности организма и пожелания, при желании резиновый член можем увеличить аж до 30-ти санциметров!.</p>
+                    <p>Регулярно повышаю размер пениса, посещая дрочильни и мастер-классы ведущих специалистов в области гейства.</p>
+                    <p>Моя цель - помочь вам достичь гармонии тела и духа, избавиться от болей и напряжения, улучшить самочувствие и качество жизни.</p>
+                    <a href="#contact" class="btn">Связаться со мной</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://source.unsplash.com/random/600x800/?massage-therapist" alt="Массажист Артем">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>Отзывы клиентов</h2>
+            </div>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="review-text">
+                        "Артем - настоящий профессионал! После секса  чувствую себя полностью обновленным. Хуй не стоит, улучшился фимоз. Рекомендую всем!"
+                    </div>
+                    <div class="review-author">- Ангелина труба, 34 года</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-text">
+                        "Регулярно хожу к Артему на спортивный массаж. Отлично ТРАХАЕТ после интенсивных тренировок. Спасибо за профессионализм!"
+                    </div>
+                    <div class="review-author">- Марсель хуесос, 28 лет</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-text">
+                        "Обратилась с проблемой то что не стоит пенис. После курса антихуйного массажа виден заметный результат! Хуй как не стоял так и не стоит. Спасибо!"
+                    </div>
+                    <div class="review-author">- Виталинка тушь, 41 год</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-text">
+                        "Лучший массажист, к которому я обращался! Индивидуальный подход, приятная атмосфера и потрясающий результат после каждого сеанса."
+                    </div>
+                    <div class="review-author">- Иван кудрявый, 45 лет</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Контакты и запись</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Мои контакты</h3>
+                    <p><i>📍</i> г. Саранск ул. Веселовского 13</p>
+                    <p><i>📞</i> +7 927-197-30-10</p>
+                    <p><i>✉️</i> artem.piska.massage@example.com</p>
+                    <p><i>🕒</i> Пн-Пт: 9:00 - 21:00, Сб-Вс: 10:00 - 18:00</p>
+                    <div style="margin-top: 30px;">
+                        <a href="#contact" class="btn">Позвонить сейчас</a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Записаться на сеанс</h3>
+                    <form>
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="tel" placeholder="Ваш телефон" required>
+                        <input type="email" placeholder="Ваш e-mail">
+                        <select style="width: 100%; padding: 12px; margin-bottom: 20px; background-color: #111; border: 1px solid #333; border-radius: 5px; color: #fff;">
+                            <option value="">Выберите услугу</option>
+                            <option value="classic">Классический массаж</option>
+                            <option value="medical">Лечебный массаж</option>
+                            <option value="sport">Спортивный массаж</option>
+                            <option value="anticellulite">Антицеллюлитный массаж</option>
+                            <option value="relax">Расслабляющий массаж</option>
+                            <option value="back">Массаж спины</option>
+                        </select>
+                        <textarea placeholder="Ваше сообщение" rows="5"></textarea>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">Массажист <span>Артем</span></div>
+                <p>&copy; 2023 Массажист Артем. Все права защищены.</p>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">VK</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Плавная прокрутка к якорям
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Изменение шапки при прокрутке
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(0, 0, 0, 0.9)';
+            } else {
+                header.style.backgroundColor = '#000';
+            }
+        });
+    </script>
+</body>
+</html>
